@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.camera.view.PreviewView
+        android:id="@+id/previewView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <FrameLayout
+        android:id="@+id/overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#80000000"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView android:id="@+id/tvLuma"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="#FFFFFF" />
+            <TextView android:id="@+id/tvXyz"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="#FFFFFF" />
+            <TextView android:id="@+id/tvLight"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="#FFFFFF" />
+            <TextView android:id="@+id/tvCompass"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="#FFFFFF" />
+            <TextView android:id="@+id/tvQr"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="QR: chưa quét"
+                android:textColor="#FFFF00"
+                android:textIsSelectable="true" />
+            <TextView android:id="@+id/tvArrow"
+                android:layout_width="48dp" android:layout_height="48dp"
+                android:layout_gravity="end"
+                android:gravity="center"
+                android:text="▲"
+                android:textColor="#FF5252"
+                android:textSize="32sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+            <SeekBar android:id="@+id/seekZoom"
+                android:layout_width="match_parent" android:layout_height="48dp"
+                android:max="100" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <Button android:id="@+id/btnSwitch"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Đổi cam" />
+                <Button android:id="@+id/btnCapture"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="12dp"
+                    android:text="Chụp ảnh" />
+                <Button android:id="@+id/btnTorch"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Đèn" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>
